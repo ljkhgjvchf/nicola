@@ -450,6 +450,10 @@ export const caseStudiesData: Record<string, CaseStudyData> = {
   }
 };
 
+// Local hero images ship a 720px "-m" copy for phones (see public/case-study-img/).
+export const heroSrcSet = (src: string) =>
+  src.startsWith('/case-study-img/') ? `${src.replace(/\.jpg$/, '-m.jpg')} 720w, ${src} 1280w` : undefined;
+
 // Helper function to render text with bold markdown
 const renderTextWithBold = (text: string) => {
   const parts = text.split(/(\*\*[^*]+\*\*)/g);
@@ -502,6 +506,8 @@ const CaseStudy = () => {
         <div className="relative h-[50vh] overflow-hidden">
           <img
             src={caseStudy.imageUrl}
+            srcSet={heroSrcSet(caseStudy.imageUrl)}
+            sizes="100vw"
             alt={caseStudy.clientName}
             className="w-full h-full object-cover"
           />

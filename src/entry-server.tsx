@@ -5,7 +5,9 @@ import { StaticRouter } from 'react-router-dom/server';
 import { ThemeProvider } from 'next-themes';
 import { LanguageProvider, translations } from './contexts/LanguageContext';
 import { AppRoutes, AppShell } from './App';
-import { caseStudiesData } from './pages/CaseStudy';
+import { caseStudiesData, heroSrcSet } from './pages/CaseStudy';
+
+export { heroSrcSet };
 
 const SITE = 'https://www.convertleads.xyz';
 const ORG = { '@type': 'Organization', name: 'Convertleads', url: `${SITE}/`, logo: `${SITE}/ai-landing/assets/favicon-c-source.png` };

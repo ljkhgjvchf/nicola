@@ -5,7 +5,7 @@ import path from 'node:path';
 
 const SITE = 'https://www.convertleads.xyz';
 const template = fs.readFileSync('dist/index.html', 'utf8');
-const { render, pages } = await import(path.resolve('dist-ssr/entry-server.js'));
+const { render, pages, heroSrcSet } = await import(path.resolve('dist-ssr/entry-server.js'));
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const HEAD = /<!--seo-head-->[\s\S]*<!--\/seo-head-->/;
@@ -25,7 +25,7 @@ for (const p of pages) {
     `<meta name="twitter:card" content="summary_large_image" />`,
     // Case study hero = LCP image: fetch it before the CSS/JS chain finds it.
     ...(p.image.startsWith(`${SITE}/case-study-img/`)
-      ? [`<link rel="preload" as="image" href="${p.image.slice(SITE.length)}" fetchpriority="high" />`]
+      ? [`<link rel="preload" as="image" imagesrcset="${heroSrcSet(p.image.slice(SITE.length))}" imagesizes="100vw" fetchpriority="high" />`]
       : []),
     ...p.jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].join('\n    ');
