@@ -23,6 +23,10 @@ for (const p of pages) {
     `<meta property="og:url" content="${SITE}${p.url}" />`,
     `<meta property="og:image" content="${esc(p.image)}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
+    // Case study hero = LCP image: fetch it before the CSS/JS chain finds it.
+    ...(p.image.startsWith(`${SITE}/case-study-img/`)
+      ? [`<link rel="preload" as="image" href="${p.image.slice(SITE.length)}" fetchpriority="high" />`]
+      : []),
     ...p.jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
   ].join('\n    ');
   const html = template
