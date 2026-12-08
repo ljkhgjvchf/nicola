@@ -2,11 +2,9 @@
 // crawlers get the text, H1 and per-page head tags without running JS.
 import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom/server';
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ThemeProvider } from 'next-themes';
-import { TooltipProvider } from '@/components/ui/tooltip';
 import { LanguageProvider, translations } from './contexts/LanguageContext';
-import { AppRoutes } from './App';
+import { AppRoutes, AppShell } from './App';
 import { caseStudiesData } from './pages/CaseStudy';
 
 const SITE = 'https://www.convertleads.xyz';
@@ -63,13 +61,11 @@ export function render(url: string) {
   return renderToString(
     <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
       <LanguageProvider>
-        <QueryClientProvider client={new QueryClient()}>
-          <TooltipProvider>
-            <StaticRouter location={url}>
-              <AppRoutes />
-            </StaticRouter>
-          </TooltipProvider>
-        </QueryClientProvider>
+        <AppShell>
+          <StaticRouter location={url}>
+            <AppRoutes />
+          </StaticRouter>
+        </AppShell>
       </LanguageProvider>
     </ThemeProvider>,
   );

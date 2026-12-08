@@ -493,7 +493,7 @@ const CaseStudy = () => {
       <Navigation />
       
       <motion.div
-        initial={{ opacity: 0 }}
+        initial={false}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6 }}
         className="pt-20"
@@ -511,7 +511,7 @@ const CaseStudy = () => {
         {/* Content */}
         <div className="max-w-4xl mx-auto px-6 -mt-32 relative z-10 pb-24">
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
@@ -573,7 +573,7 @@ const CaseStudy = () => {
               {caseStudy.sections.map((section, idx) => (
                 <motion.div
                   key={idx}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.3 + idx * 0.1 }}
                   className="glass-card p-6 md:p-8"
@@ -603,7 +603,7 @@ const CaseStudy = () => {
               {/* Tools */}
               {caseStudy.tools && (
                 <motion.div
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.5 }}
                   className="glass-card p-6 md:p-8"
@@ -625,7 +625,7 @@ const CaseStudy = () => {
               {/* Skills */}
               {caseStudy.skills && (
                 <motion.div
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.6 }}
                   className="glass-card p-6 md:p-8"
@@ -647,7 +647,7 @@ const CaseStudy = () => {
               {/* Budget */}
               {caseStudy.budget && (
                 <motion.div
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.7 }}
                   className="glass-card p-6 md:p-8"
@@ -663,7 +663,7 @@ const CaseStudy = () => {
               {/* Gallery */}
               {caseStudy.gallery && caseStudy.gallery.length > 0 && (
                 <motion.div
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.8 }}
                   className="glass-card p-6 md:p-8"
@@ -697,7 +697,7 @@ const CaseStudy = () => {
               {/* Press Section */}
               {caseStudy.press && (
                 <motion.div
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.9 }}
                   className="glass-card p-6 md:p-8"
@@ -730,7 +730,7 @@ const CaseStudy = () => {
               {/* Social Highlights */}
               {caseStudy.socialHighlights && (
                 <motion.div
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.95 }}
                   className="glass-card p-6 md:p-8"
@@ -762,7 +762,7 @@ const CaseStudy = () => {
               {/* Custom Gallery (EIT style) */}
               {caseStudy.customGallery && (
                 <motion.div
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 1.0 }}
                   className="glass-card p-6 md:p-8"
