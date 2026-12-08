@@ -64,7 +64,9 @@ const EITGallery = ({ images }: { images: string[] }) => {
           >
             <img
               src={img}
-              alt={`EIT Gallery ${idx + 1}`}
+              alt={`EIT Jumpstarter event photo ${idx + 1}`}
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover block"
             />
           </div>
@@ -74,11 +76,11 @@ const EITGallery = ({ images }: { images: string[] }) => {
   );
 };
 
-const caseStudiesData: Record<string, CaseStudyData> = {
+export const caseStudiesData: Record<string, CaseStudyData> = {
   eit: {
     clientName: 'EIT Jumpstarter',
     clientUrl: 'https://eitjumpstarter.eu',
-    imageUrl: 'https://eitjumpstarter.eu/wp-content/uploads/2025/11/Awards_advance_logo-32.jpg',
+    imageUrl: '/case-study-img/eit-1.jpg',
     subtitle: '+49% YoY increase in programme applications',
     tagline: 'User Acquisition & Digital Communications Strategy',
     sections: [
@@ -146,19 +148,19 @@ const caseStudiesData: Record<string, CaseStudyData> = {
     ],
     customGallery: {
       images: [
-        'https://eitjumpstarter.eu/wp-content/uploads/2025/11/image-2025-11-28T221320.957-1024x576.jpg',
-        'https://eitjumpstarter.eu/wp-content/uploads/2025/11/image-cover-1024x576.jpg',
-        'https://eitjumpstarter.eu/wp-content/uploads/2025/02/image-59-1-e1751362680199-1024x766.jpg',
-        'https://eitjumpstarter.eu/wp-content/uploads/2025/02/54180968733_4be334c2e6_k-e1740649837284-1024x1024.jpg',
-        'https://eitjumpstarter.eu/wp-content/uploads/2025/04/image-2025-05-01T010707.067-1024x576.jpg',
-        'https://eitjumpstarter.eu/wp-content/uploads/2026/03/eit-jumpstarter-2026-cover-news-1024x576.jpg',
+        '/case-study-img/eit-2.jpg',
+        '/case-study-img/eit-3.jpg',
+        '/case-study-img/eit-4.jpg',
+        '/case-study-img/eit-5.jpg',
+        '/case-study-img/eit-6.jpg',
+        '/case-study-img/eit-7.jpg',
       ],
     },
   },
   exclusible: {
     clientName: 'Exclusible.com',
     clientUrl: 'https://www.exclusible.com/',
-    imageUrl: 'https://cdn2.spatial.io/assets/v1/thumbnails/6467b2f8d21fda533a3bcfb3/customThumbnail/r/dfedb2c4c8c5bf16fe9d75e01840e8452563a8383e7e60d410bb7db9ed1d245a/1746112091/w3840q75fwebp',
+    imageUrl: '/case-study-img/exclusible-1.jpg',
     subtitle: '+300% in B2B lead generation',
     tagline: 'Lead Generation Growth Strategy',
     sections: [
@@ -223,7 +225,7 @@ const caseStudiesData: Record<string, CaseStudyData> = {
   alpine: {
     clientName: 'Alpine',
     clientUrl: 'https://www.alpinecars.com/',
-    imageUrl: 'https://cdn.group.renault.com/alp/master/alpine-new-cars/product-plans/a110-obvious/hero-zone/alpine-obvious-hero-zone-001.jpg.ximg.largex2.webp/ff4ea1c853.webp',
+    imageUrl: '/case-study-img/alpine-1.jpg',
     subtitle: 'Community of +50k members in 3 weeks',
     tagline: 'Digital Collection Launch & Community Building',
     externalLinks: [
@@ -283,16 +285,16 @@ const caseStudiesData: Record<string, CaseStudyData> = {
     skills: ['Web3 audience knowledge', 'Growth hacking', 'On-chain analysis', 'Project management'],
     budget: '$30K total',
     gallery: [
-      'https://cdn.group.renault.com/alp/master/alpine-new-cars/product-plans/a110-obvious/editorial/alpine-obvious-002.jpg.ximg.largex2.webp/59584d47e9.webp',
-      'https://cdn.group.renault.com/alp/master/alpine-new-cars/product-plans/a110-obvious/editorial/alpine-obvious-004.jpg.ximg.largex2.webp/d01641f7e1.webp',
-      'https://cdn.group.renault.com/alp/master/alpine-new-cars/product-plans/a110-obvious/editorial/alpine-obvious-003.jpg.ximg.largex2.webp/967d97ac6d.webp',
-      'https://cdn.group.renault.com/alp/master/alpine-new-cars/product-plans/a110-obvious/editorial/alpine-obvious-005.jpg.ximg.largex2.webp/f2fe016caf.webp'
+      '/case-study-img/alpine-2.jpg',
+      '/case-study-img/alpine-3.jpg',
+      '/case-study-img/alpine-4.jpg',
+      '/case-study-img/alpine-5.jpg'
     ]
   },
   doppl: {
     clientName: 'Doppl.ai',
     clientUrl: 'https://www.dopple.ai/',
-    imageUrl: 'https://framerusercontent.com/images/m7ETnDyND68tTrM9sCBz8vAE.png',
+    imageUrl: '/case-study-img/doppl-1.jpg',
     subtitle: '+90K waiting list subscribers in 3 weeks',
     tagline: 'AI Digital Twin of Yourself',
     sections: [
@@ -338,10 +340,10 @@ const caseStudiesData: Record<string, CaseStudyData> = {
     skills: ['Strategic planning', 'Growth hacking', 'Market analysis', 'Plan execution', 'Cross-functional collaboration'],
     budget: '$20K total',
     gallery: [
-      'https://framerusercontent.com/images/RiFO6DG3N8ND8frQEjw0ROHrtlk.png',
-      'https://framerusercontent.com/images/GSmt9fH4aYtsooChHVId3evSAE.png',
-      'https://framerusercontent.com/images/93BCMD8K0HnRSQ3V41NCagCRS6Q.png?scale-down-to=2048',
-      'https://framerusercontent.com/images/uP9o9jFg7JPjKL7lUY5KtcREqis.png'
+      '/case-study-img/doppl-2.jpg',
+      '/case-study-img/doppl-3.jpg',
+      '/case-study-img/doppl-4.jpg',
+      '/case-study-img/doppl-5.jpg'
     ],
     press: {
       title: 'Doppl in the Press',
@@ -368,7 +370,7 @@ const caseStudiesData: Record<string, CaseStudyData> = {
   highloop: {
     clientName: 'Highloop',
     clientUrl: 'https://www.producthunt.com/products/highloop',
-    imageUrl: 'https://ph-files.imgix.net/7c9d3819-1a50-40ec-b21e-03d08ebadcb8.jpeg?auto=compress&codec=mozjpeg&cs=strip&auto=format&w=569&h=320&fit=max&frame=1&dpr=2',
+    imageUrl: '/case-study-img/highloop-1.jpg',
     subtitle: 'GTM strategy for Web3 CRM',
     tagline: 'Web3 CRM',
     hideVisitLink: true,
@@ -441,9 +443,9 @@ const caseStudiesData: Record<string, CaseStudyData> = {
     skills: ['Strategic planning', 'Growth hacking', 'CRM', 'Market analysis', 'Plan execution', 'Cross-functional collaboration'],
     budget: '$1,500 total (giveaway)',
     gallery: [
-      'https://ph-files.imgix.net/afe37ddf-9170-43cc-a6d7-24dd38f2eb9b.jpeg?auto=compress&codec=mozjpeg&cs=strip&auto=format&w=569&h=320&fit=max&frame=1&dpr=2',
-      'https://ph-files.imgix.net/270da182-0189-4ea8-9b23-d9c8a34a4ba2.jpeg?auto=compress&codec=mozjpeg&cs=strip&auto=format&w=569&h=320&fit=max&frame=1&dpr=2',
-      'https://ph-files.imgix.net/7c9d3819-1a50-40ec-b21e-03d08ebadcb8.jpeg?auto=compress&codec=mozjpeg&cs=strip&auto=format&w=569&h=320&fit=max&frame=1&dpr=2'
+      '/case-study-img/highloop-2.jpg',
+      '/case-study-img/highloop-3.jpg',
+      '/case-study-img/highloop-1.jpg'
     ]
   }
 };
@@ -681,7 +683,9 @@ const CaseStudy = () => {
                       >
                         <img 
                           src={img} 
-                          alt={`${caseStudy.clientName} gallery ${idx + 1}`}
+                          alt={`${caseStudy.clientName} campaign visual ${idx + 1}`}
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
                         />
                       </a>

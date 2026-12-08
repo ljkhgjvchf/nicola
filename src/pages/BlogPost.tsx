@@ -85,7 +85,7 @@ const PostEN = () => (
     <h2>Lovable + Claude = $10K Website (almost) for free</h2>
     <p>
       Here's what it actually takes to build a "$10K website" with AI, and exactly how I did it for{' '}
-      <a href="https://convertleads.pro">convertleads.pro</a>.
+      <a href="https://www.convertleads.xyz/">convertleads.xyz</a>.
     </p>
     <p>It's not a 1-click prompt. It took me a month to perfect the website as a non-tech.</p>
     <p>
@@ -154,7 +154,7 @@ const PostIT = () => (
     <h2>Lovable + Claude = Website da $10K (quasi) gratis</h2>
     <p>
       Ecco cosa serve davvero per costruire un "$10K website" con l'AI, e come l'ho fatto per{' '}
-      <a href="https://convertleads.pro">convertleads.pro</a>.
+      <a href="https://www.convertleads.xyz/">convertleads.xyz</a>.
     </p>
     <p>Non è un prompt one-click. Mi ci è voluto un mese per perfezionare il sito, da non-tech.</p>
     <p>

@@ -1,4 +1,6 @@
 {
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "redirects": [
     {
       "source": "/(.*)",
@@ -7,12 +9,17 @@
       "permanent": true
     }
   ],
+  "headers": [
+    { "source": "/dashboard", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
+    { "source": "/dashboard/:path*", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
+    { "source": "/ai-landing/brand-kit.html", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
+  ],
   "rewrites": [
     { "source": "/dashboard", "destination": "https://convertleads-dashboard-rho.vercel.app/dashboard" },
     { "source": "/dashboard/:path*", "destination": "https://convertleads-dashboard-rho.vercel.app/dashboard/:path*" },
-    { "source": "/blog", "destination": "/index.html" },
-    { "source": "/blog/:slug", "destination": "/index.html" },
-    { "source": "/case-study/:slug", "destination": "/index.html" },
-    { "source": "/tools", "destination": "/index.html" }
+    { "source": "/blog", "destination": "/prerender/blog.html" },
+    { "source": "/blog/:slug", "destination": "/prerender/blog/:slug.html" },
+    { "source": "/case-study/:slug", "destination": "/prerender/case-study/:slug.html" },
+    { "source": "/tools", "destination": "/prerender/tools.html" }
   ]
 }
